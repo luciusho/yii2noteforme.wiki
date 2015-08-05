@@ -4,6 +4,7 @@
 compareAttribute: It would be the name of the attribute suffixed with _repeat.
 compareValue : A constant value , it should be compared with input value.
 operator : What type of condition we have to check They are ‘==’,’===’,’>’,’>=’,’<','<=', '!=','!==' Ex: Compare Password And Confirm Password:
+***
 `public function rules(){
     return [
         [[‘passwordConfirm’], ‘compare’, ‘compareAttribute’ => ‘password’],     
@@ -14,4 +15,6 @@ operator : What type of condition we have to check They are ‘==’,’===’,�
     ];
 }
 `
+***
+
 - Checkbox validate
